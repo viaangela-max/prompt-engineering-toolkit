@@ -1,0 +1,22 @@
+[
+  {
+    "id": "bug-label-ui",
+    "input": "The login button is hidden behind the keyboard.",
+    "must_include": [
+      "UI"
+    ],
+    "must_not_include": [
+      "LOGIC",
+      "DATABASE"
+    ],
+    "max_words": 1
+  },
+  {
+    "id": "bug-label-db",
+    "input": "Two users got the same ID after saving.",
+    "must_include": [
+      "DATABASE"
+    ],
+    "max_words": 1
+  }
+]
