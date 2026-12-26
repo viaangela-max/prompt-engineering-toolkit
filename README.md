@@ -112,4 +112,4 @@ My Prompt Engineering Assistant is an AI skill published on Agensi that helps us
 
 **Published Listing:** [Prompt Engineering Assistant on Agensi](https://www.agensi.io/skills/prompt-engineering-assistant)
 
-**Testing:** Tested all three working modes using practical test cases. Results and improvement opportunities are documented in the `07-prompt-testing` directory.
+**Testing:** Tested all three working modes using practical test cases. Results and improvement opportunities are documented in the `07-Prompt-Testing` directory.
